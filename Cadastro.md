@@ -1,0 +1,1 @@
+Cadastro a partir de e-mail, usuário e senha
